@@ -1,0 +1,35 @@
+{
+  "name": "amit-csc-travel-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend for AMIT CSC & TRAVEL DIGITAL PORTAL — Next.js + TypeScript + Tailwind",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "clsx": "^1.2.1",
+    "framer-motion": "^11.0.0",
+    "lucide-react": "^0.260.0",
+    "next": "15.0.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-hook-form": "^7.50.0",
+    "react-query": "^4.40.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.5.0",
+    "@types/react": "19.0.57",
+    "autoprefixer": "^10.4.14",
+    "eslint": "8.56.0",
+    "eslint-config-next": "15.0.0",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^4.1.0",
+    "typescript": "5.6.2"
+  }
+}
