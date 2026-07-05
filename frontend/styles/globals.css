@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global token usage */
+:root{
+  --color-primary: #B30000;
+  --color-secondary: #004AAD;
+  --color-accent: #FFD400;
+  --color-success: #00A651;
+  --color-danger: #D32F2F;
+  --bg: #F5F7FA;
+  --text: #1E293B;
+  --white: #FFFFFF;
+  --radius-card: 24px;
+}
+
+html,body,#__next{
+  height:100%;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background-color: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Utility helpers */
+.container {
+  max-width: 1200px;
+}
+
+/* Sticky header offsets */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(6px);
+  background: rgba(255,255,255,0.88);
+  border-bottom: 1px solid rgba(30,41,59,0.04);
+}
